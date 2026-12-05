@@ -58,7 +58,7 @@ This lab documents end-to-end host firewall administration on **Windows Server 2
                                                            |
   1. HTTP Request (TCP Port 80) -------------------------->|---> [ Inbound Rule: Block Port - 80 ]
      Test-NetConnection -Port 80                           |     - Active: TcpTestSucceeded = False
-     [http://192.168.139.131/web/test.html](http://192.168.139.131/web/test.html)                  |     - Disabled: IIS Webpage Loads
+     [http://192.168.139.131/web/test.html]                |     - Disabled: IIS Webpage Loads
                                                            |
   2. ICMP Echo Request (Ping) ---------------------------->|---> [ Inbound Rule: Block Inbound Ping ]
      ping 192.168.139.131                                  |     - Active: 100% Loss (Timed Out)
