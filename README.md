@@ -336,7 +336,7 @@ Confirmed **`Block Inbound Ping (ICMPv4)`** was active (`Enabled: Yes`, `Action:
 
 ### Phase 7: Verifying & Reversing the Inbound ICMPv4 Block
 
-Ran `ping 192.168.139.131` from Command Prompt (`C:\Users\dhana>`), verifying 100% packet loss (`4 x Request timed out.`) while the ICMPv4 block rule was active.
+Ran `ping 192.168.139.131` from Command Prompt (`C:\Users\RootCipherX>`), verifying 100% packet loss (`4 x Request timed out.`) while the ICMPv4 block rule was active.
 <br>
 
 ![Verify Ping Timed Out](images/48-verify-created-rule.png)
