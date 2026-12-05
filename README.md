@@ -1,12 +1,12 @@
 # Windows Defender Firewall Administration: Inbound, Outbound & ICMP Rule Filtering
 
-## 📖 Table of Contents
-- [Introduction to Host-Based Firewalls](#-introduction-to-host-based-firewalls)
-- [Project Overview](#-project-overview)
-- [Objective](#-objective)
-- [Lab Environment & Network Baseline](#️-lab-environment--network-baseline)
-- [Firewall Traffic Architecture (ASCII Diagram)](#-firewall-traffic-architecture)
-- [Step-by-Step Implementation](#-step-by-step-implementation)
+## Table of Contents
+- [Introduction to Host-Based Firewalls](#introduction-to-host-based-firewalls)
+- [Project Overview](#project-overview)
+- [Objective](#objective)
+- [Lab Environment & Network Baseline](#️lab-environment--network-baseline)
+- [Firewall Traffic Architecture (ASCII Diagram)](#firewall-traffic-architecture)
+- [Step-by-Step Implementation](#step-by-step-implementation)
   - [Phase 1: Launching Windows Defender Firewall (3 Administrative Methods)](#phase-1-launching-windows-defender-firewall-3-administrative-methods)
   - [Phase 2: Baseline IIS Web Server Check & Inbound TCP Port 80 Block](#phase-2-baseline-iis-web-server-check--inbound-tcp-port-80-block)
   - [Phase 3: Verifying & Reversing the Inbound Port 80 Block](#phase-3-verifying--reversing-the-inbound-port-80-block)
@@ -14,8 +14,8 @@
   - [Phase 5: Verifying & Reversing the Outbound Browser Block](#phase-5-verifying--reversing-the-outbound-browser-block)
   - [Phase 6: Blocking Inbound ICMPv4 Ping Requests](#phase-6-blocking-inbound-icmpv4-ping-requests)
   - [Phase 7: Verifying & Reversing the Inbound ICMPv4 Block](#phase-7-verifying--reversing-the-inbound-icmpv4-block)
-- [Operational Takeaways & Hardening Best Practices](#-operational-takeaways--hardening-best-practices)
-- [Disclaimer](#️-disclaimer)
+- [Operational Takeaways & Hardening Best Practices](#operational-takeaways--hardening-best-practices)
+- [Disclaimer](#️disclaimer)
 
 ---
 
